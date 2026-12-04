@@ -2,10 +2,6 @@ Project Gutenberg Australia
 a treasure-trove of literature
 treasure found hidden with no evidence of ownership
 BROWSE the site for other works by this author (and our other authors) or get HELP Reading, Downloading and Converting files) or SEARCH the entire site with Google Site Search
- 
-
------
-
 
 Jane Eyre (an Autobiography) by Charlotte Bronte
 From the 1897 Service & Paton edition
@@ -17,6 +13,7 @@ This Work
 IS RESPECTFULLY INSCRIBED
 BY
 THE AUTHOR
+
 
 PREFACE
 A preface to the first edition of "Jane Eyre" being unnecessary, I gave none: this second edition demands a few words both of acknowledgment and miscellaneous remark.
@@ -57,6 +54,10 @@ This explanation will serve to rectify mistakes which may already have been made
 CURRER BELL.
 
 April 13th, 1848.
+
+
+-----
+
 
 CHAPTER I
 There was no possibility of taking a walk that day. We had been wandering, indeed, in the leafless shrubbery an hour in the morning; but since dinner (Mrs. Reed, when there was no company, dined early) the cold winter wind had brought with it clouds so sombre, and a rain so penetrating, that further out-door exercise was now out of the question.
