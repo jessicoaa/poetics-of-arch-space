@@ -3,7 +3,7 @@
     - Total word count
     - Average word length
     - Highlight "windows" throughout the texts (to understand how authors throughout different periods are using an architectural feature to develop the story.
-        - Number of instances that "window" appears. Obtain a numerical value for how many times "window" appears in the text.
+        - Obtain a numerical value for how many times "window" appears in the text.
         - Extract all sentences where "window" appears.
     - Collocations including windows/sentences with window in it? paragraph with window? 10-grams? 
         - What if I look at 9-grams with the word window at the center, and remove all common words to see which words are most frequently used around it?'''
@@ -109,6 +109,7 @@ def get_term_ct(word_lst, term_set):
 def term_grams(word_lst):
     # Finding 9-grams with query word at center, making a list/tuple (idk) of what words are most often around the query word (although this would remove common words/function words)
     pass
+
 
 #This produces a list of all the sentences in the text, excluding chapter/section titles and metadata.
 def get_sent(file_name):
