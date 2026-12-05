@@ -15,8 +15,8 @@ This project analyzes texts across the Victorian and Modernist literary periods:
 * `ice_palace.txt` — *"The Ice Palace"* by F. Scott Fitzgerald (1920, Modernist)
 * `may_day.txt` — *"May Day"* by F. Scott Fitzgerald (1920, Modernist)
 * `mrs_dalloway.txt` — *Mrs. Dalloway* by Virginia Woolf (1925, Modernist)
-* `main.py` — *(Update with your script's filename)* The primary analysis script.
+* `main.py` — *text_analysis* The primary analysis script.
 
 ## Credits & Contact
 * **Author:** Jessica Adenuga
-* **Course / Context:** Introduction to Computational Humanities
+* **Course/Context** Introduction to Computational Humanities, Final Project
