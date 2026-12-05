@@ -1,0 +1,12 @@
+NOTES
+
+I want this to pull the following information from the texts::
+- TTR
+- Total word count
+- Average word length
+- Highlight "windows" throughout the texts (to understand how authors throughout different periods are using an architectural feature to develop the story.
+    - Obtain a numerical value for how many times "window" appears in the text.
+    - Extract all sentences where "window" appears.
+- Collocations including windows/sentences with window in it? paragraph with window? 10-grams? 
+    - What if I look at 9-grams with the word window at the center, and remove all common words to see which words are most frequently used around it?'''
+
