@@ -1,10 +1,10 @@
 Files,Time Period,Term Count,Term Frequency,Common Nouns,Common Adjectives
 agnesgrey.txt,19th Century,43,0.06%,"[('work', 3), ('cat', 3), ('park', 3), ('fear', 2), ('mother', 2)]","[('open', 2), ('mr', 2), ('constant', 1), ('mary', 1), ('precious', 1)]"
 janeeyre.txt,19th Century,299,0.16%,"[('seat', 8), ('room', 8), ('door', 6), ('table', 6), ('wind', 5)]","[('long', 6), ('open', 5), ('little', 5), ('miss', 4), ('red', 3)]"
-group,19th Century,171.0,0.11%,"[('room', 9), ('seat', 8), ('s', 7), ('door', 6), ('table', 6)]","[('open', 7), ('long', 6), ('miss', 5), ('little', 5), ('small', 3)]"
+group summary,19th Century,171.0,0.11%,"[('room', 9), ('seat', 8), ('s', 7), ('door', 6), ('table', 6)]","[('open', 7), ('long', 6), ('miss', 5), ('little', 5), ('small', 3)]"
 ,,,,,
 icepalace.txt,20th Century,19,0.23%,"[('chin', 3), ('happer', 2), ('year', 2), ('clark', 2), ('arm', 2)]","[('old', 3), ('carrol', 2), ('nineteen', 1), ('s', 1), ('impossible', 1)]"
 mayday.txt,20th Century,22,0.13%,"[('cigarette', 2), ('dean', 1), ('calves', 1), ('knees', 1), ('morning', 1)]","[('open', 3), ('fresh', 1), ('underwear', 1), ('old', 1), ('fourth', 1)]"
 mrsdalloway.txt,20th Century,111,0.18%,"[('shop', 6), ('motor', 6), ('men', 4), ('lady', 4), ('course', 3)]","[('old', 7), ('white', 4), ('open', 3), ('full', 3), ('large', 3)]"
-group,20th Century,50.67,0.18%,"[('shop', 6), ('motor', 6), ('car', 4), ('body', 4), ('time', 4)]","[('old', 11), ('open', 6), ('white', 5), ('full', 3), ('large', 3)]"
+group summary,20th Century,50.67,0.18%,"[('shop', 6), ('motor', 6), ('car', 4), ('body', 4), ('time', 4)]","[('old', 11), ('open', 6), ('white', 5), ('full', 3), ('large', 3)]"
 ,,,,,

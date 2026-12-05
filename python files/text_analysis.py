@@ -318,7 +318,7 @@ def analyze_a_corpus(folder, data_csv_fpath=None, pos_csv_fpath=None):
             total_wd_len += raw_wd_len
 
         group_row = {
-            'Files': 'group',
+            'Files': 'group summary',
             'TTR': round(total_ttr / n, 2),
             'Word Count': round(total_wd_ct / n, 2),
             'Average Word Length': round(total_wd_len / n, 2),
@@ -345,7 +345,7 @@ def analyze_a_corpus(folder, data_csv_fpath=None, pos_csv_fpath=None):
             combined_adjs.update(a_cnt)
 
         group_row = {
-            'Files': 'group',
+            'Files': 'group summary',
             'Time Period': period,
             'Term Count': round(total_term_ct / n, 2),
             'Term Frequency': f"{(total_term_freq / n):.2%}",
