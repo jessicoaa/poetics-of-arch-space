@@ -29,11 +29,6 @@ window_words = {
     # Glass & Weather Effects
     "glass", "frosted", "stained", "fogged", "condensation", "frost", 
     "glare", "reflection",
-
-    # Actions & Atmosphere
-    #"peek", "peeking", "peeked", "peep", "peeping", "peer", "peering", "peered",
-    #"gaze", "gazing", "gazed", "sunbeam", "sunbeams", "sunlight", "moonlight", 
-    #"breeze", "overlook", "overlooking", "overlooked"
 }
 
 # STEP 2: FUNCTION DEFINITIONS
