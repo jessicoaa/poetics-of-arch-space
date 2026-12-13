@@ -1,5 +1,6 @@
 # Window Imagery & Lexical Analysis in Victorian and Modernist Fiction
 
+
 ## Project Description & Objective
 This program aims to perform a computational text analysis on a corpus of Victorian and Modernist literary works to understand how Victorian authors and Modernist authors use the word "windows" in their writing. At its current stage, the code provides context information from the text that intends to assist researchers in recognizing patterns between a large number of texts. 
 
