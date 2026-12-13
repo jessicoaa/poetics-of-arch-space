@@ -1,7 +1,7 @@
 # Window Imagery & Lexical Analysis in Victorian and Modernist Fiction
 
 ## Project Description & Purpose
-This program performs a computational text analysis on a corpus of Victorian and Modernist literary works to understand the complexity and meaning of use for "windows" in these works. Specifically, the script extracts:
+This program performs a computational text analysis on a corpus of Victorian and Modernist literary works to understand the complexity and meaning of use for the word "windows" in these works. Specifically, the script extracts:
 * **Type-Token Ratio (TTR):** A measure of lexical diversity within each text.
 * **Total Word Count:** The overall length of the analyzed work.
 * **Average Word Length:** The mean character count per word.
