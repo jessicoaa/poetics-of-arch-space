@@ -199,7 +199,8 @@ def find_common_pos(file_name):
         tagged_words = nltk.pos_tag(words)
 
         for word, tag in tagged_words:
-            if word in excluded_words:
+            # ---> REPLACE YOUR OLD `if word in excluded_words:` LINE WITH THIS:
+            if word in excluded_words or len(word) <= 1:
                 continue
 
             # Noun tags: NN (singular), NNS (plural), NNP (proper singular), NNPS (proper plural)
