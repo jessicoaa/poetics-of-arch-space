@@ -12,6 +12,9 @@ nltk.download("averaged_perceptron_tagger_eng", quiet=True)
 from nltk.tokenize.punkt import PunktSentenceTokenizer, PunktParameters
 
 window_words = {
+    # The hardcoding was done to define the parameters of the project. 
+    # In order to contridict false positives, a close reading of each text was performed.  
+    
     # Direct & Types
     "window", "windows", "windowpane", "windowpanes", "windowsill", "windowsills",
     "skylight", "skylights", "porthole", "portholes", "casement", "bay", "dormer",
@@ -53,7 +56,6 @@ def find_time_period(file):
                     return "19th Century"
                 elif 1900 <= year < 2000:
                     return "20th Century"
-
     return "Unknown"
     
 #This produces a list of all the words in the text, exluding metadata and section titles. The required input is the file name of the text file.
