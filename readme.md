@@ -1,7 +1,10 @@
 # Window Imagery & Lexical Analysis in Victorian and Modernist Fiction
 
-## Project Description & Purpose
-This program performs a computational text analysis on a corpus of Victorian and Modernist literary works to understand the complexity and meaning of use for the word "windows" in these works. Specifically, the script extracts:
+
+## Project Description & Objective
+This program aims to perform a computational text analysis on a corpus of Victorian and Modernist literary works to understand how Victorian authors and Modernist authors use the word "windows" in their writing. At its current stage, the code provides context information from the text that intends to assist researchers in recognizing patterns between a large number of texts. 
+
+Specifically, the script extracts:
 * **Type-Token Ratio (TTR):** A measure of lexical diversity within each text.
 * **Total Word Count:** The overall length of the analyzed work.
 * **Average Word Length:** The mean character count per word.
@@ -15,8 +18,9 @@ This project analyzes texts across the Victorian and Modernist literary periods:
 * `ice_palace.txt` — *"The Ice Palace"* by F. Scott Fitzgerald (1920, Modernist)
 * `may_day.txt` — *"May Day"* by F. Scott Fitzgerald (1920, Modernist)
 * `mrs_dalloway.txt` — *Mrs. Dalloway* by Virginia Woolf (1925, Modernist)
-* `main.py` — *text_analysis* The primary analysis script.
+* `text_analysis.py` — *text_analysis* The primary analysis script.
 
 ## Credits & Contact
-* **Author:** Jessica Adenuga
-* **Course/Context** Introduction to Computational Humanities, Final Project
+* **Group Members:** Jessica Adenuga, Saty Mukherjee, Isabella Nissel
+* **Course:** Introduction to Computational Humanities
+* **Context:**: The Poetics of Architectural Space (Final Project)
