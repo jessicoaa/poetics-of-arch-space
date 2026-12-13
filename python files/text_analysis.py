@@ -12,6 +12,9 @@ nltk.download("averaged_perceptron_tagger_eng", quiet=True)
 from nltk.tokenize.punkt import PunktSentenceTokenizer, PunktParameters
 
 window_words = {
+    # The hardcoding was done to define the parameters of the project. 
+    # In order to contridict false positives, a close reading of each text was performed.  
+    
     # Direct & Types
     "window", "windows", "windowpane", "windowpanes", "windowsill", "windowsills",
     "skylight", "skylights", "porthole", "portholes", "casement", "bay", "dormer",
@@ -53,8 +56,10 @@ def find_time_period(file):
                     return "19th Century"
                 elif 1900 <= year < 2000:
                     return "20th Century"
-                elif 2000 <= year < 2100:
-                    return "21st Century"
+
+                #uncomment to use for future projects that include literary works form the 21st century 
+                #elif 2000 <= year < 2100:
+                 #   return "21st Century"
 
     return "Unknown"
     
