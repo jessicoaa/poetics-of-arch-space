@@ -53,8 +53,6 @@ def find_time_period(file):
                     return "19th Century"
                 elif 1900 <= year < 2000:
                     return "20th Century"
-                elif 2000 <= year < 2100:
-                    return "21st Century"
 
     return "Unknown"
     
@@ -180,26 +178,6 @@ def get_term_sent(file_name, term_set):
     return term_sentences
 
 #This function finds the most common nouns and adjectives that appear in sentences containing the word "window", excluding common function words. It returns the top 5 nouns and adjectives along with their counts.
-#It ended up not having enough data to be useful, so I commented it out. I may come back to it later if I can find a better way to get more data.
-#def common_term_bigrams(file_name):
-    with open("data/function_words.txt", encoding="utf-8") as f:
-        func_words = set(re.findall(r"\b[a-z]+\b", f.read().lower()))
-
-    target_terms = {"window", "windows"}
-    term_sent = get_term_sent(file_name, target_terms)
-    trigram_counts = Counter()
-
-    for sent in term_sent:
-        words = re.findall(r"\b[a-z]+(?:'[a-z]+)?\b", sent.lower())
-
-        for w1, w2, w3 in nltk.trigrams(words):
-            # Exactly ONE word is "window" or "windows", and NEITHER is a function word
-            if (w1 in target_terms) != (w2 in target_terms) and (w1 not in func_words and w2 not in func_words):
-                trigram_counts[(w1, w2, w3)] += 1
-
-    return trigram_counts.most_common(5)
-
-#This function finds the most common nouns and adjectives that appear in sentences containing the word "window", excluding common function words. It returns the top 5 nouns and adjectives along with their counts.
 def find_common_pos(file_name):
     # 1. Load function words and add "window" to the excluded set
     with open("data/function_words.txt", encoding="utf-8") as f:
@@ -265,8 +243,8 @@ def analyze_pos_file(file):
         'Time Period': time_period,
         'Term Count': term_ct,
         'Term Frequency': f"{term_freq:.2%}",
-        'Common Nouns': noun_counts.most_common(5),
-        'Common Adjectives': adj_counts.most_common(5),
+        'Common Nouns, Count': noun_counts.most_common(5),
+        'Common Adjectives, Count': adj_counts.most_common(5),
     }
 
     # Return raw numeric freq and Counters so analyze_a_corpus can average/combine them
@@ -349,8 +327,8 @@ def analyze_a_corpus(folder, data_csv_fpath=None, pos_csv_fpath=None):
             'Time Period': period,
             'Term Count': round(total_term_ct / n, 2),
             'Term Frequency': f"{(total_term_freq / n):.2%}",
-            'Common Nouns': combined_nouns.most_common(5),
-            'Common Adjectives': combined_adjs.most_common(5),
+            'Common Nouns, Count': combined_nouns.most_common(5),
+            'Common Adjectives, Count': combined_adjs.most_common(5),
         }
         final_pos_rows.append(group_row)
         final_pos_rows.append({key: '' for key in group_row.keys()})

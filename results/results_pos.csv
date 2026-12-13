@@ -1,4 +1,4 @@
-Files,Time Period,Term Count,Term Frequency,Common Nouns,Common Adjectives
+Files,Time Period,Term Count,Term Frequency,"Common Nouns, Count","Common Adjectives, Count"
 agnesgrey.txt,19th Century,43,0.06%,"[('work', 3), ('cat', 3), ('park', 3), ('fear', 2), ('mother', 2)]","[('open', 2), ('mr', 2), ('constant', 1), ('mary', 1), ('precious', 1)]"
 janeeyre.txt,19th Century,299,0.16%,"[('seat', 8), ('room', 8), ('door', 6), ('table', 6), ('wind', 5)]","[('long', 6), ('open', 5), ('little', 5), ('miss', 4), ('red', 3)]"
 group summary,19th Century,171.0,0.11%,"[('room', 9), ('seat', 8), ('s', 7), ('door', 6), ('table', 6)]","[('open', 7), ('long', 6), ('miss', 5), ('little', 5), ('small', 3)]"
