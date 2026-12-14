@@ -23,4 +23,4 @@ This project analyzes texts across the Victorian and Modernist literary periods:
 ## Credits & Contact
 * **Group Members:** Jessica Adenuga, Saty Mukherjee, Isabella Nissel
 * **Course:** Introduction to Computational Humanities
-* **Context:**: The Poetics of Architectural Space (Final Project)
+* **Context:** The Poetics of Architectural Space (Final Project)
